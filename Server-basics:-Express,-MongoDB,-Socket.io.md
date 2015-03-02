@@ -24,3 +24,7 @@ Creates and reads session cookies for user identification between requests. Plac
 
 Used for authenticating and controlling authorization in routing. Also used are the [passport-twitter](https://github.com/jaredhanson/passport-twitter), [passport-facebook](https://github.com/jaredhanson/passport-facebook), [passport-google-oauth](https://github.com/jaredhanson/passport-google-oauth) authentication strategies.
 
+
+# MongoDB and Mongoose
+
+In order to use the generator, you 
