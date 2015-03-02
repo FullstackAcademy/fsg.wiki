@@ -16,5 +16,5 @@ Parses any request body attached to a `POST` or `PUT` request and places it on `
 
 ## [express-session](https://github.com/expressjs/session)
 
-Creates and reads session cookies for user identification between requests. Places information on `req.session`.
+Creates and reads session cookies for user identification between requests. Places information on `req.session`. It uses [connect-mongo](https://github.com/kcbanner/connect-mongo) to persist session information.
 
