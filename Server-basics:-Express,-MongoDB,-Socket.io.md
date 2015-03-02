@@ -18,3 +18,7 @@ Parses any request body attached to a `POST` or `PUT` request and places it on `
 
 Creates and reads session cookies for user identification between requests. Places information on `req.session`. It uses [connect-mongo](https://github.com/kcbanner/connect-mongo) to persist session information.
 
+## [passport](https://github.com/jaredhanson/passport)
+
+Used for authenticating and controlling authorization in routing. Also used are the [passport-twitter](https://github.com/jaredhanson/passport-twitter), [passport-facebook](https://github.com/jaredhanson/passport-facebook), [passport-google-oauth](https://github.com/jaredhanson/passport-google-oauth) authentication strategies.
+
