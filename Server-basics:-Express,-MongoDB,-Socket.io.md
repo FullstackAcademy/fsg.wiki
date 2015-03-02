@@ -30,3 +30,7 @@ Used for authenticating and controlling authorization in routing. Also used are 
 In the program's database initialization ([server/db/index.js](https://github.com/FullstackAcademy/fsg/blob/master/generated/server/db/index.js)), a connection is established to a MongoDB database running on port 27017. The database URI comes from the environment configuration.
 
 Generated also is a simple `User` model that has an `email` field and other fields for basic authentication (`password`/`salt`, `google.id`, `facebook.id`, etc). This model is registered in ([server/db/index.js](https://github.com/FullstackAcademy/fsg/blob/master/generated/server/db/index.js)) and used throughout the server application by referencing the registered model (`mongoose.model('User')`). This is the recommended way of working with Mongoose models, as opposed to `require`ing the file itself by location.
+
+# Socket.io
+
+A very simple [socket.io](https://github.com/Automattic/socket.io/) integration is established in [server/io/index.js](https://github.com/FullstackAcademy/fsg/blob/master/generated/server/io/index.js). This gets attached to our http server created in [server/start.js](https://github.com/FullstackAcademy/fsg/blob/master/generated/server/start.js). In later pages, we will quickly go over how the browser application connects to the websocket.
