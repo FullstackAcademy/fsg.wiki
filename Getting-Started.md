@@ -1,0 +1,13 @@
+The purpose of this tool is to generate a foundation for new projects. In order to produce these foundational files, you need to first install the tool:
+
+```bash
+npm install -g fsg
+```
+
+Create a new directory for your project anywhere on your machine and `cd` into it:
+
+```bash
+mkdir insert-project-name-here && cd insert-project-name-here
+```
+
+Once inside, simply running the command `fsg` will produce the beginning files.
