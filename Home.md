@@ -11,3 +11,19 @@ mkdir insert-project-name-here && cd insert-project-name-here
 ```
 
 Once inside, simply running the command `fsg` will produce the beginning files.
+
+After you've generated the files, ensure the following commands are run in the project root:
+
+```bash
+npm install
+```
+
+```bash
+bower install
+```
+
+```bash
+gulp build
+```
+
+If you do not have `bower` or `gulp` installed on your machine, install them using `npm install -g`.
