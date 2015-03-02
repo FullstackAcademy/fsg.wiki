@@ -27,4 +27,4 @@ Used for authenticating and controlling authorization in routing. Also used are 
 
 # MongoDB and Mongoose
 
-In order to use the generator, you 
+In the program's database initialization ([server/db/index.js](https://github.com/FullstackAcademy/fsg/blob/master/generated/server/db/index.js)), a connection is established to a MongoDB database running on port 27017.
