@@ -4,9 +4,17 @@ The Express application begins its definition in the file `/server/app/index.js`
 
 ## [serve-favicon](https://github.com/expressjs/serve-favicon)
 
-If the request URL is /favicon.ico, serve up the favicon. [Reference](https://github.com/FullstackAcademy/fsg/blob/master/generated/server/app/configure/static-middleware.js#L13)
+If the request URL is /favicon.ico, serve up the favicon.
 
-[cookie-parser](https://github.com/expressjs/cookie-parser)
-[body-parser](https://github.com/expressjs/body-parser)
-[express-session](https://github.com/expressjs/session)
+## [cookie-parser](https://github.com/expressjs/cookie-parser)
+
+Parses the cookie string included in requests and places an object on `req.cookies`.
+
+## [body-parser](https://github.com/expressjs/body-parser)
+
+Parses any request body attached to a `POST` or `PUT` request and places it on `req.body`.
+
+## [express-session](https://github.com/expressjs/session)
+
+Creates and reads session cookies for user identification between requests. Places information on `req.session`.
 
