@@ -11,3 +11,7 @@
 [Authentication Strategies](https://github.com/FullstackAcademy/fsg/wiki/04.-Authentication-Strategies)
 
 [Building Routes](https://github.com/FullstackAcademy/fsg/wiki/05.-Routes)
+
+### Browser
+
+[Front-End Application](https://github.com/FullstackAcademy/fsg/wiki/06.-Front-end-application-and-third-party-components)
