@@ -1,1 +1,1 @@
-Welcome to the fsg wiki!
+### This wiki is a WIP (work-in-progress). Check back often for more sections, tutorials and updates.
