@@ -5,6 +5,9 @@
 ### Server
 
 [Express, MongoDB, Socket.io](https://github.com/FullstackAcademy/fsg/wiki/02.-Server-basics:-Express,-MongoDB,-Socket.io)
+
 [Environment Variables](https://github.com/FullstackAcademy/fsg/wiki/03.-Environment-Variables)
+
 [Authentication Strategies](https://github.com/FullstackAcademy/fsg/wiki/04.-Authentication-Strategies)
+
 [Building Routes](https://github.com/FullstackAcademy/fsg/wiki/05.-Routes)
