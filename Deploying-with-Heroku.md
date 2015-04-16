@@ -24,8 +24,7 @@ To deploy, you should be able to follow these steps.
 
 4. `heroku config:set SESSION_SECRET=anythingyouwant`
   - This is the second and last configuration requirement for your application to run. Much like the previous step, this sets the environment variable in your application when heroku runs it. This variable is accessed inside of `server/env/production.js`.
-
-**Optional**: Any other environment variables being used--most likely third-party authentication credentials--need to be set in a similar fashion to the above. Reference the environment variable files.
+  - **Optional**: Any other environment variables being used--most likely third-party authentication credentials--need to be set in a similar fashion to the above. Reference the environment variable files.
 
 5. `heroku addons:add mongolab`
   - This will create a MongoDB instance in the cloud for your application to use while on heroku. This will also set the `MONGOLAB_URI` environment variable that is referenced in `server/env/production.js`.
