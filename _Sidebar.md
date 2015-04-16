@@ -2,7 +2,7 @@
 
 ### Introduction
 
-[Getting Started](https://github.com/FullstackAcademy/fsg/wiki/01.-Getting-Started)
+[Getting Started](https://github.com/FullstackAcademy/fsg/wiki/Getting-Started)
 
 [New Technologies](https://github.com/FullstackAcademy/fsg/wiki/New-Technologies)
 
