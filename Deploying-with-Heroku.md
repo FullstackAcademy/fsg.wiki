@@ -20,3 +20,17 @@ To deploy, you should be able to follow these steps.
   - This will generate a heroku application for your project. `git remote show` should now list `heroku` as a remote repository for your git project.
 
 3. `heroku config:set NODE_ENV=production`
+  - This command will tell heroku to start your application with an environment variable `NODE_ENV` equal to `production`. This is read in `server/env/index.js` in order to select the `server/env/production.js` file for application information.
+
+4. `heroku config:set SESSION_SECRET=anythingyouwant`
+  - This is the second and last configuration requirement for your application to run. Much like the previous step, this sets the environment variable in your application when heroku runs it. This variable is accessed inside of `server/env/production.js`.
+
+**Optional**: Any other environment variables being used--most likely third-party authentication credentials--need to be set in a similar fashion to the above. Reference the environment variable files.
+
+5. `heroku addons:add mongolab`
+  - This will create a MongoDB instance in the cloud for your application to use while on heroku. This will also set the `MONGOLAB_URI` environment variable that is referenced in `server/env/production.js`.
+  - If you have never used mongolab in the past, you will be asked to enter payment information. You will only be charged if your application makes a lot of queries which is typically the result of **high** traffic.
+
+6. `git push heroku master`
+  - Ensure you have something to push.
+  - This will deploy your code to heroku. This will be the way you redeploy your application once changes are made.
