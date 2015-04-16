@@ -34,3 +34,8 @@ To deploy, you should be able to follow these steps.
 6. `git push heroku master`
   - Ensure you have something to push.
   - This will deploy your code to heroku. This will be the way you redeploy your application once changes are made.
+  - This will likely take a while the first time as `npm install` runs for the first time.
+
+7. `heroku open`
+  - Simply opens your application's heroku URL in your browser. It should work! Congrats!
+  - If it doesn't work, run `heroku config` and ensure that `MONGOLAB_URI` is set, `SESSION_SECRET` is set and `NODE_ENV` is set to `production`.
