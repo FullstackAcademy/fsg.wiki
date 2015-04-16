@@ -1,1 +1,4 @@
 Deployment with Heroku should be streamlined, depending on the functionality and needs of your application. Before attempting to deploy, it is suggested that you read [Getting Started with Node.js on Heroku](https://devcenter.heroku.com/articles/getting-started-with-nodejs).
+
+To deploy, you should be able to follow these steps. **If your application requires extra processes or tasks, your mileage may vary**.
+
