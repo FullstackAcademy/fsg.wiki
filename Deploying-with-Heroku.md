@@ -2,3 +2,7 @@ Deployment with Heroku should be streamlined, depending on the functionality and
 
 To deploy, you should be able to follow these steps. **If your application requires extra processes or tasks, your mileage may vary**.
 
+1. Ensure you have a heroku account authenticated on your machine. Read [Getting Started with Node.js on Heroku](https://devcenter.heroku.com/articles/getting-started-with-nodejs) if you have not already.
+
+2. In project root: `heroku create` 
+  - This will generate 
