@@ -24,4 +24,4 @@
 
 ### Deployment
 
-[Deploying with Heroku]()
+[Deploying with Heroku](https://github.com/FullstackAcademy/fsg/wiki/Deploying-with-Heroku)
