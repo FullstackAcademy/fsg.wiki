@@ -18,13 +18,4 @@
 
 [Front-End Application](https://github.com/FullstackAcademy/fsg/wiki/06.-Front-end-application-and-third-party-components)
 
-
-### Video Tutorials
-
-[Generating a Project](https://github.com/FullstackAcademy/fsg/wiki)
-
-[Understanding the Gulp Process](https://github.com/FullstackAcademy/fsg/wiki)
-
-[Working with Authentication](https://github.com/FullstackAcademy/fsg/wiki)
-
-[Deploying with Heroku](https://github.com/FullstackAcademy/fsg/wiki)
+[Using Gulp](https://github.com/FullstackAcademy/fsg/wiki/Using-Gulp)
