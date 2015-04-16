@@ -5,6 +5,7 @@ To deploy, you should be able to follow these steps.
 ---
 
 #### Note:
+
 - **Your project should already be a git project.**
 - **All listed commands should be run in your project root.**
 - **If your application requires extra processes or tasks, your mileage may vary**.
