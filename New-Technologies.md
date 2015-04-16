@@ -20,13 +20,13 @@ The Gulp process facilitates automated testing for both server and browser code.
 
 **Notable technologies being used for this testing workflow**:
 
-## Sinon
+### Sinon
 
 A library for creating spies, stubs, etc., useful for creating isolated unit tests.
 
 http://sinonjs.org/
 
-## Karma
+### Karma
 
 A utility technology for instantiating a mock browser and environment in order to test front-end code. Configuration for this environment can be found at `tests/browser/karma.conf.js`.
 
