@@ -18,4 +18,4 @@
 
 [Front-End Application](https://github.com/FullstackAcademy/fsg/wiki/06.-Front-end-application-and-third-party-components)
 
-[Using Gulp](https://github.com/FullstackAcademy/fsg/wiki/Using-Gulp)
+[Using Gulp](https://github.com/FullstackAcademy/fsg/wiki/07.-Using-Gulp)
