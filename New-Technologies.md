@@ -8,6 +8,20 @@ Gulp is used to manage and run a number of development-time and on-deploy tasks.
 
 [Learning Gulp](http://leveluptuts.com/tutorials/learning-gulp).
 
+**Included in the Gulp process**:
+
+### jshint
+
+A code quality tool that gives you hints about code quality e.g. unexpected globals, missing syntax, inefficient loops. When using the Gulp process, this will run on save for both front- and back-end code.
+
+http://jshint.com/
+
+### babel
+
+An ES6 transpiler, allowing for the authoring of ES6 code. This is used for front-end code to be written in ES6. Writing ES6 is optional; ES5 code is simply transpile to itself.
+
+http://babeljs.io/
+
 # Socket.io
 
 Socket can be used in order to allow for real-time messaging between the server process and connected browsers.
