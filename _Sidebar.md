@@ -4,6 +4,8 @@
 
 [Getting Started](https://github.com/FullstackAcademy/fsg/wiki/01.-Getting-Started)
 
+[New Technologies](https://github.com/FullstackAcademy/fsg/wiki/New-Technologies)
+
 ### Server
 
 [Express, MongoDB, Socket.io](https://github.com/FullstackAcademy/fsg/wiki/02.-Server-basics:-Express,-MongoDB,-Socket.io)
