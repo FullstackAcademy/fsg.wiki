@@ -18,7 +18,7 @@ http://jshint.com/
 
 ### babel
 
-An ES6 transpiler, allowing for the authoring of ES6 code. This is used for front-end code to be written in ES6. Writing ES6 is optional; ES5 code is simply transpile to itself.
+An ES6 transpiler, allowing for the authoring of ES6 code. This is used for front-end code to be written in ES6. Writing ES6 is optional; ES5 code is simply transpiled to itself.
 
 http://babeljs.io/
 
