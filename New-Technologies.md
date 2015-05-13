@@ -30,7 +30,7 @@ http://socket.io/get-started/chat/
 
 # Testing
 
-The Gulp process facilitates automated testing for both server and browser code. Included in the initial scaffolding are examples of unit test files: a server-side test for the user model (`tests/server/models/user-test.js`) and browser tests for the `fsaPreBuilt` functionality (`tests/browser/fsa-prebuilt/*`).
+The Gulp process facilitates automated testing for both server and browser code. Included in the initial scaffolding are examples of unit test files: a server-side test for the user model (`server/app/api/users/user.model.spec.js`) and browser tests for the `fsaPreBuilt` functionality (`browser/app/fsa/*.spec.js`).
 
 **Notable technologies being used for this testing workflow**:
 
