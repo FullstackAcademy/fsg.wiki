@@ -42,7 +42,7 @@ http://sinonjs.org/
 
 ### Karma
 
-A utility technology for instantiating a mock browser and environment in order to test front-end code. Configuration for this environment can be found at `tests/browser/karma.conf.js`.
+A utility technology for instantiating a mock browser and environment in order to test front-end code. Configuration for this environment can be found at `karma.conf.js`.
 
 http://karma-runner.github.io/0.12/index.html
 
