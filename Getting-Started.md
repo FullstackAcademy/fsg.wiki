@@ -23,14 +23,10 @@ npm install
 ```
 
 ```bash
-bower install
-```
-
-```bash
 gulp build
 ```
 
-If you do not have `bower` or `gulp` installed on your machine, install them using `npm install -g`.
+If you do not have `gulp` installed on your machine, install it using `npm install -g gulp`.
 
 ## MongoDB database
 
