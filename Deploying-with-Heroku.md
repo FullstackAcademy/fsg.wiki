@@ -41,3 +41,4 @@ To deploy, you should be able to follow these steps.
     - Run `heroku config` and ensure that `MONGOLAB_URI` is set, `SESSION_SECRET` is set and `NODE_ENV` is set to `production`.
     - Make sure your `package.json` has the correct `start` script. Heroku uses this command to start your process.
     - Make sure your `package.json` has the correct `postinstall` script. This should resemble `gulp build` by default.
+    - Your application may require extra steps to successfully deploy. These extra steps are application-specific and can not be addressed in this walkthrough.
