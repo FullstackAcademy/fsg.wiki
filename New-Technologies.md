@@ -10,11 +10,11 @@ Gulp is used to manage and run a number of development-time and on-deploy tasks.
 
 **Included in the Gulp process**:
 
-### jshint
+### eslint
 
 A code quality tool that gives you hints about code quality e.g. unexpected globals, missing syntax, inefficient loops. When using the Gulp process, this will run on save for both front- and back-end code.
 
-http://jshint.com/
+http://eslint.com/
 
 ### babel
 
