@@ -28,6 +28,6 @@ gulp build
 
 If you do not have `gulp` installed on your machine, install it using `npm install -g gulp`.
 
-## MongoDB database
+## Postgres database
 
-Finally, the generated project assumes a running MongoDB database on port `27017` (the default MongoDB port).
+Finally, the generated project assumes a running postgres database on port `5432` (the default port).
