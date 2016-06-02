@@ -8,7 +8,7 @@
 
 ### Server
 
-[Express, MongoDB, Socket.io](https://github.com/FullstackAcademy/fsg/wiki/02.-Server-basics:-Express,-MongoDB,-Socket.io)
+[Express, Postgres, Socket.io](https://github.com/FullstackAcademy/fsg/wiki/02.-Server-basics:-Express,-Postgres,-Socket.io)
 
 [Environment Variables](https://github.com/FullstackAcademy/fsg/wiki/03.-Environment-Variables)
 
