@@ -8,13 +8,27 @@ npm install -g fsg
 
 ## Scaffolding out the foundational files
 
-Create a new directory for your project anywhere on your machine and `cd` into it:
+The `fsg` command-line tool can be used in a couple different ways.
+
+### Option A: No Arguments
 
 ```bash
-mkdir insert-project-name-here && cd insert-project-name-here
+fsg
 ```
 
-Once inside, simply running the command `fsg` will produce the beginning files.
+Simply running `fsg` in a directory creates a sub-folder `generated` containing your new application files.
+
+### Option B: Path Argument
+
+Alternatively, `fsg` can take a file path (even one that does not exist yet), and it will use/create the destination folder and fill it with your new application files.
+
+```bash
+fsg path/to/any/directory/you/prefer
+```
+
+If you have already made and `cd`'d into a directory, and want to fill it with the new app files, simply run `fsg .`.
+
+## Installation & Build
 
 After you've generated the files, ensure the following commands are run in the project root:
 
