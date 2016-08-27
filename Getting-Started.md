@@ -22,7 +22,7 @@ After you've generated the files, ensure the following commands are run in the p
 npm install
 ```
 
-<small>Note for Linux users: if you get the error `You need to install postgresql-server-dev-X.Y for building a server-side extension or libpq-dev for building a client-side application`, then run `sudo apt-get install libpq-dev` and try `npm install` again.</small>
+*<small>Note for Linux users: if you get the error `You need to install postgresql-server-dev-X.Y for building a server-side extension or libpq-dev for building a client-side application`, then run `sudo apt-get install libpq-dev` and try `npm install` again.</small>*
 
 ```bash
 gulp build
