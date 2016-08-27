@@ -26,7 +26,11 @@ Alternatively, `fsg` can take a file path (even one that does not exist yet), an
 fsg path/to/any/directory/you/prefer
 ```
 
-If you have already made and `cd`'d into a directory, and want to fill it with the new app files, simply run `fsg .`.
+If you have already made and `cd`'d into a directory, and want to fill it with the new app files, simply use the `.` path.
+
+```bash
+fsg . # caution, this will put the new files in your current folder!
+```
 
 ## Installation & Build
 
