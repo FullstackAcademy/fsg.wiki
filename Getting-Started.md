@@ -34,7 +34,7 @@ fsg . # caution, this will put the new files in your current folder!
 
 ## Installation & Build
 
-After you've generated the files, ensure the following commands are run in the project root:
+After you've generated the files, ensure the following commands are run in the project root (`generated/` unless you used a path argument as explained above):
 
 ```bash
 npm install
