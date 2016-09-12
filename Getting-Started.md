@@ -20,7 +20,7 @@ Simply running `fsg` in a directory creates a sub-folder `generated` containing 
 
 ### Option B: Path Argument
 
-Alternatively, `fsg` can take a file path (even one that does not exist yet), and it will use/create the destination folder and fill it with your new application files.
+Alternatively, `fsg` can take a file path (relative or absolute, and even one that does not exist yet), and it will use/create the destination folder and fill it with your new application files.
 
 ```bash
 fsg path/to/any/directory/you/prefer
