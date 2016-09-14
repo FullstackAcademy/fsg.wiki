@@ -26,4 +26,6 @@
 
 ### Deployment
 
+[Continuous Integration with Codeship](https://github.com/FullstackAcademy/fsg/wiki/Continuous-Integration)
+
 [Deploying with Heroku](https://github.com/FullstackAcademy/fsg/wiki/Deploying-with-Heroku)
