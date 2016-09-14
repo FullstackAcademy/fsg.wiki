@@ -38,3 +38,9 @@ Under *Test Commands*, replace the sample code with the following:
 gulp testServerJS
 gulp testBrowserJS
 ```
+
+## Kicking off a Test
+
+Codeship automatically added a web hook to the repo when you connected it. The next time you push a commit (or new branch) or make a PR, it will kick off a test for you. Monitor the build and make sure it goes through; ask an instructor for help if there are any errors.
+
+That's it! From now on you'll get automated online feedback in your PRs notifying you if tests fail. Naturally, this is more helpful if you've written thorough tests.
