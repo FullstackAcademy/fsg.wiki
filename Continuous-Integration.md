@@ -39,6 +39,8 @@ gulp testServerJS
 gulp testBrowserJS
 ```
 
+Finally, save your changes.
+
 ## Kicking off a Test
 
 Codeship automatically added a web hook to the repo when you connected it. The next time you push a commit (or new branch) or make a PR, it will kick off a test for you. Monitor the build and make sure it goes through; ask an instructor for help if there are any errors.
