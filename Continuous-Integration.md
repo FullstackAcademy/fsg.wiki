@@ -36,5 +36,5 @@ Under *Test Commands*, replace the sample code with the following:
 
 ```sh
 gulp testServerJS
-# gulp testBrowserJS # disabled until headless Chrome is released
+gulp testBrowserJS
 ```
