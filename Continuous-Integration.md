@@ -1,4 +1,4 @@
-In deployed applications, one method of releasing updates is *continuous integration* — every new approved change is immediately checked in to the live app. CI services can hook into GitHub and enable features like running test suites for every PR, grading code quality, automatically deploying the most recent updates to the master branch, etc.
+In deployed applications, one method of releasing updates is *continuous integration* — new changes are checked in several times a day, with automated test suites to verify the build. CI services can hook into GitHub and enable features like running test suites for every PR, grading code quality, automatically deploying the most recent updates to the live app, etc.
 
 There are [many good CI services](https://github.com/ligurio/Continuous-Integration-services/blob/master/continuous-integration-services-list.md) out there. Some of the most popular include:
 
