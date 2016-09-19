@@ -34,4 +34,4 @@
 
 [Codeship.io: automated deployment to Digital Ocean](https://github.com/FullstackAcademy/fsg/wiki/Codeship.io:-automated-deployment-to-Digital-Ocean)
 
-[Heroku: automated deployment to Heroku]()
+[Heroku: automated deployment to Heroku](https://github.com/FullstackAcademy/fsg/wiki/Heroku:-automatic-deployment-to-Heroku)
