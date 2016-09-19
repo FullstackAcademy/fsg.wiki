@@ -26,6 +26,12 @@
 
 ### Deployment
 
-[Continuous Integration with Codeship](https://github.com/FullstackAcademy/fsg/wiki/Continuous-Integration)
-
 [Deploying with Heroku](https://github.com/FullstackAcademy/fsg/wiki/Deploying-with-Heroku)
+
+### Continuous Integration
+
+[Codeship.io: automated testing](https://github.com/FullstackAcademy/fsg/wiki/Continuous-Integration)
+
+[Codeship.io: automated deployment to Digital Ocean]()
+
+[Heroku: automated deployment to Heroku]()
