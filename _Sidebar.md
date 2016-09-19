@@ -32,6 +32,6 @@
 
 [Codeship.io: automated testing](https://github.com/FullstackAcademy/fsg/wiki/Continuous-Integration)
 
-[Codeship.io: automated deployment to Digital Ocean]()
+[Codeship.io: automated deployment to Digital Ocean](https://github.com/FullstackAcademy/fsg/wiki/Codeship.io:-automated-deployment-to-Digital-Ocean)
 
 [Heroku: automated deployment to Heroku]()
