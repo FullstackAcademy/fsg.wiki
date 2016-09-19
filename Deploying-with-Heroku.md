@@ -28,7 +28,7 @@ To deploy, you should be able to follow these steps.
 
 5. `heroku addons:create heroku-postgresql:hobby-dev`
   - This will also set the `DATABASE_URL` environment variable.
-  - **IMPORTANT** - your `server/env/production.js` currently uses `DATABASE_URI` as the location of the database url. You will need to change `process.env.DATABASEURI` to `process.env.DATABASEURL` -- keep everything else the same.
+  - **IMPORTANT** - your `server/env/production.js` currently uses `DATABASE_URI` as the location of the database url. You will need to change `process.env.DATABASE_URI` to `process.env.DATABASE_URL` — keep everything else the same.
 
 6. `git push heroku master`
   - Ensure you have something to push.
