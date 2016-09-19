@@ -42,3 +42,7 @@ To deploy, you should be able to follow these steps.
     - Make sure your `package.json` has the correct `start` script. Heroku uses this command to start your process.
     - Make sure your `package.json` has the correct `postinstall` script. This should resemble `gulp build` by default.
     - Your application may require extra steps to successfully deploy. These extra steps are application-specific and can not be addressed in this walkthrough.
+
+---
+
+Once you've deployed, you can re-deploy in the future easily via `git push heroku master`. But why not take things a step further and enable [continuous integration with automated deployment](https://github.com/FullstackAcademy/fsg/wiki/Heroku:-automatic-deployment-to-Heroku)?
