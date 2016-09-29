@@ -27,7 +27,7 @@ Under *Setup Commands*, replace the sample code with the following:
 ```sh
 psql -c 'create database fsg;'
 psql -c 'create database "testing-fsg";'
-nvm install node # installs latest; may need to change this in the future
+# nvm install node # broke as of 6.7.0, but FSG has the node engine spec'd in package.json; that works fine.
 npm install -g gulp
 npm install
 ```
